@@ -1,0 +1,19 @@
+TÍTULO YOUTUBE: DCSync: hacerse pasar por un controlador de dominio 🪞
+
+DESCRIPCIÓN:
+Cómo un atacante con permisos de replicación pide todos los hashes del dominio sin tocar el disco del DC.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #DCSync #Mimikatz #Replicación
+
+DURACIÓN: 62.1 s
+
+GUION (locución):
+[  0.0s · hook] ¿Y si en vez de robar el archivo de contraseñas, le pides amablemente al controlador que te lo mande? Eso es DCSync.
+[  7.6s · analogy] Los controladores de dominio se copian entre ellos los cambios. Es como dos sucursales de un banco sincronizando su caja fuerte. DCSync es alguien que llama diciendo: soy la otra sucursal, mándame todo.
+[ 20.4s · diagram] Requisito: tener permisos de replicación, que por defecto tienen los Domain Admins. El atacante pide la replicación y el DC le envía los hashes, incluido el de K R B T G T.
+[ 31.5s · checklist] Defensa y detección: revisa quién tiene los permisos de replicación, alerta si una petición de replicación llega desde un equipo que no es un controlador, y vigila el evento 4662 con esos permisos.
+[ 43.8s · quiz] Mini reto: ¿necesita DCSync ejecutar código en el controlador?
+[ 51.6s · quiz] La B. Usa el protocolo legítimo de replicación, por eso es tan sigiloso.
+[ 57.2s · outro] Sígueme: con ese hash de K R B T G T llega el Golden Ticket.

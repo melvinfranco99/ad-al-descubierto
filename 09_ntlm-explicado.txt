@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: NTLM explicado: el reto y la respuesta 🔐
+
+DESCRIPCIÓN:
+Cómo funciona la autenticación NTLM (desafío-respuesta) y por qué sigue siendo un problema de seguridad.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #NTLM #Autenticación #Windows
+
+DURACIÓN: 56.3 s
+
+GUION (locución):
+[  0.0s · hook] Tu contraseña nunca viaja por la red con NTLM. Y aun así, NTLM es un regalo para los atacantes.
+[  8.0s · diagram] Funciona con un desafío. El PC dice: quiero entrar. El servidor responde con un número aleatorio. El PC lo cifra con el hash de la contraseña y lo devuelve. El servidor se lo pasa al controlador de dominio, que comprueba el resultado.
+[ 24.1s · analogy] Es como un portero que te dice una palabra al azar y tú respondes con una frase que solo sabe quien conoce el secreto. El problema: la clave para responder es el hash, no la contraseña.
+[ 34.3s · compare] Sus problemas: con el hash basta, no hace falta la contraseña. Las respuestas se pueden reenviar a otro servidor. Y no verifica al servidor. Lo ideal: usar Kerberos, firmar SMB y LDAP y auditar el uso de NTLM para ir eliminándolo.
+[ 51.2s · outro] Sígueme, que el siguiente es Kerberos explicado como un parque de atracciones.

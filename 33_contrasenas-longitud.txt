@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: ¿Cuánto tarda en romperse tu contraseña? 📏
+
+DESCRIPCIÓN:
+Comparativa del tiempo de fuerza bruta según longitud con hash NT y una GPU moderna. Spoiler: la longitud gana a la complejidad.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Contraseñas #Passphrase #Hashcat
+
+DURACIÓN: 52.2 s
+
+GUION (locución):
+[  0.0s · hook] Ocho caracteres con mayúsculas, números y símbolos. ¿Segura? Mira cuánto aguanta frente a una frase larga.
+[  8.6s · bars] Fuerza bruta pura contra hash NT, a cien mil millones de intentos por segundo: ocho letras minúsculas, dos segundos. Ocho caracteres de todo tipo, unas dieciocho horas. Doce caracteres, cientos de miles de años. Y una frase de dieciséis letras minúsculas, miles de años.
+[ 26.6s · compare] Pero ojo: la fuerza bruta no es lo único. Verano dos mil veinticuatro con exclamación cae en segundos con diccionarios, aunque sea compleja. Lo que funciona: frases largas que no sean famosas y una lista de contraseñas prohibidas.
+[ 40.9s · statement] Recomendación: mínimo catorce caracteres para usuarios, y mucho más para cuentas de servicio o admins.
+[ 47.7s · outro] Sígueme: en el siguiente, el grupo que protege a tus admins.

@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Delegación NO restringida: el servidor que guarda tus llaves 🗝️
+
+DESCRIPCIÓN:
+Por qué un servidor con delegación sin restricciones guarda los TGT de quien se conecta y cómo se abusa para comprometer el dominio.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Delegation #Kerberos #PrinterBug
+
+DURACIÓN: 49.0 s
+
+GUION (locución):
+[  0.0s · hook] Hay servidores que guardan una copia de la pulsera de todo el que se conecta. Incluida la del controlador de dominio.
+[  7.4s · analogy] Es como un aparcacoches al que le das las llaves del coche y también las de tu casa, por si acaso. Si alguien asalta al aparcacoches, tiene las llaves de todo el mundo.
+[ 17.2s · diagram] El abuso típico: el atacante compromete el servidor con delegación. Fuerza al controlador a conectarse a él, con técnicas de coerción. El TGT del controlador queda en memoria, y con él puede hacer DCSync.
+[ 30.6s · checklist] Defensa: ningún servidor con delegación no restringida salvo los controladores. Marca las cuentas sensibles como que no se pueden delegar o mételas en Protected Users. Y desactiva el servicio de cola de impresión en los controladores.
+[ 44.5s · outro] Sígueme: el próximo ataque usa certificados digitales.

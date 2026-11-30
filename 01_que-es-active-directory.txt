@@ -1,0 +1,19 @@
+TÍTULO YOUTUBE: ¿Qué es Active Directory? Explicado fácil 🏰
+
+DESCRIPCIÓN:
+El corazón de casi todas las redes corporativas Windows, explicado con una analogía: el ayuntamiento de tu empresa.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ActiveDirectory #Windows #SysAdmin
+
+DURACIÓN: 60.3 s
+
+GUION (locución):
+[  0.0s · hook] Si hackeas esto, controlas toda la empresa. Te presento Active Directory.
+[  6.0s · analogy] Piensa en un ayuntamiento. Tiene un registro de todos los vecinos, decide quién entra en cada edificio y publica normas para todos. Active Directory hace eso mismo con usuarios, equipos y permisos.
+[ 18.5s · diagram] En el centro está el controlador de dominio. Cuando Ana inicia sesión, su PC le pregunta al controlador si la contraseña es correcta. Si lo es, Ana puede entrar al servidor de ficheros, al correo o a la impresora sin volver a escribir su clave.
+[ 33.1s · stat] Se estima que alrededor del noventa por ciento de las grandes empresas lo usa. Por eso es el objetivo número uno de los atacantes.
+[ 41.4s · quiz] Mini reto: ¿qué servidor es el corazón de Active Directory?
+[ 48.8s · quiz] La B. El controlador de dominio guarda las identidades y decide quién es quién.
+[ 55.1s · outro] Sígueme, que en esta serie vamos a atacarlo y a defenderlo paso a paso.

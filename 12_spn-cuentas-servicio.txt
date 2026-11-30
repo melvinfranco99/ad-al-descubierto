@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: SPN y cuentas de servicio: el eslabón débil 🔗
+
+DESCRIPCIÓN:
+Qué es un Service Principal Name, por qué las cuentas de servicio son objetivo prioritario y cómo protegerlas con gMSA.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #SPN #ServiceAccounts #gMSA
+
+DURACIÓN: 43.9 s
+
+GUION (locución):
+[  0.0s · hook] La cuenta con la contraseña más antigua de tu empresa probablemente es una cuenta de servicio. Y tiene permisos de más.
+[  7.7s · analogy] Un SPN es como el cartel de una puerta: dice qué servicio hay detrás, y quién es el responsable. Kerberos lo usa para saber con qué llave cifrar el ticket.
+[ 17.2s · stat] El problema: en muchas auditorías aparecen cuentas de servicio con contraseñas que no se cambian desde hace años, porque nadie se atreve a romper la aplicación.
+[ 26.2s · compare] Lo que suele pasar: contraseña débil y eterna, miembro de Domain Admins por comodidad. Lo correcto: cuentas gMSA, con contraseña aleatoria de ciento veinte caracteres que el dominio rota solo, y el mínimo privilegio.
+[ 39.6s · outro] Sígueme: ya tienes la base para entender Kerberoasting.

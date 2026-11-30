@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AD al Descubierto · Shorts</title>
+<style>
+  :root { --cyan:#0891b2; --violet:#7c3aed; --red:#e11d48; --green:#059669;
+           --bg:#f6f7fb; --fg:#141a2e; --muted:#5b6478; --card:#ffffff; --line:#dfe3ee; }
+  [data-theme=dark] { --cyan:#22d3ee; --violet:#a78bfa; --red:#fb7185; --green:#34d399;
+           --bg:#070b16; --fg:#eef2ff; --muted:#8c97b8; --card:#111a36; --line:#24305a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--fg); }
+  header { position:sticky; top:0; z-index:2; display:flex; align-items:center; justify-content:space-between;
+           padding:16px 28px; background:color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(8px);
+           border-bottom:1px solid var(--line); }
+  header h1 { margin:0; font-size:1.3rem; letter-spacing:.02em; }
+  header small { color:var(--muted); margin-left:10px; font-weight:400; }
+  #theme { border:1px solid var(--line); background:var(--card); color:var(--fg); border-radius:999px;
+           padding:8px 16px; cursor:pointer; font-size:.95rem; }
+  main { max-width:1400px; margin:0 auto; padding:10px 28px 60px; }
+  h2 { display:flex; align-items:center; gap:10px; margin:34px 0 14px; font-size:1.1rem; letter-spacing:.08em; }
+  .dot { width:12px; height:12px; border-radius:50%; background:var(--acc); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden;
+          display:flex; flex-direction:column; }
+  .card video, .missing { width:100%; aspect-ratio:9/16; background:#000; display:block; }
+  .missing { display:grid; place-items:center; color:var(--muted); }
+  .info { padding:12px 14px 14px; display:flex; flex-direction:column; gap:6px; flex:1; }
+  .num { color:var(--acc); font-size:.8rem; font-weight:700; }
+  h3 { margin:0; font-size:1rem; }
+  .yt { margin:0; color:var(--muted); font-size:.82rem; flex:1; }
+  .btns { display:flex; gap:6px; flex-wrap:wrap; }
+  .btns button, .btns a { font-size:.78rem; padding:6px 9px; border-radius:8px; border:1px solid var(--line);
+          background:transparent; color:var(--fg); cursor:pointer; text-decoration:none; }
+  .btns button:hover, .btns a:hover { border-color:var(--acc); color:var(--acc); }
+</style>
+</head>
+<body>
+<header>
+  <h1>🛡️ AD al Descubierto <small>40 Shorts sobre seguridad en Active Directory</small></h1>
+  <button id="theme" aria-label="Cambiar entre modo claro y oscuro">☀️ Modo claro</button>
+</header>
+<main>
+    <section style="--acc: var(--cyan)">
+      <h2><span class="dot"></span>FUNDAMENTOS</h2>
+      <div class="grid">
+      <article class="card" data-meta="{&quot;t&quot;: &quot;¿Qué es Active Directory? Explicado fácil 🏰&quot;, &quot;d&quot;: &quot;El corazón de casi todas las redes corporativas Windows, explicado con una analogía: el ayuntamiento de tu empresa.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ActiveDirectory #Windows #SysAdmin&quot;}">
+        <video controls preload="none" poster="01_que-es-active-directory.png" src="01_que-es-active-directory.mp4"></video>
+        <div class="info">
+          <span class="num">#01 · 60.3 s</span>
+          <h3>¿Qué es Active Directory?</h3>
+          <p class="yt">¿Qué es Active Directory? Explicado fácil 🏰</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="01_que-es-active-directory.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Dominio vs Árbol vs Bosque en Active Directory 🌳&quot;, &quot;d&quot;: &quot;La jerarquía de AD explicada con una analogía de empresas y franquicias. Y por qué el BOSQUE es la verdadera frontera de seguridad.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ActiveDirectory #Forest #Dominio&quot;}">
+        <video controls preload="none" poster="02_dominio-arbol-bosque.png" src="02_dominio-arbol-bosque.mp4"></video>
+        <div class="info">
+          <span class="num">#02 · 44.8 s</span>
+          <h3>Dominio, árbol y bosque</h3>
+          <p class="yt">Dominio vs Árbol vs Bosque en Active Directory 🌳</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="02_dominio-arbol-bosque.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;NTDS.dit: el archivo MÁS valioso de tu empresa 💎&quot;, &quot;d&quot;: &quot;Qué es un controlador de dominio, qué guarda NTDS.dit y por qué los atacantes lo quieren por encima de todo.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #NTDS #DomainController #Hashes&quot;}">
+        <video controls preload="none" poster="03_controlador-de-dominio-ntds.png" src="03_controlador-de-dominio-ntds.mp4"></video>
+        <div class="info">
+          <span class="num">#03 · 47.9 s</span>
+          <h3>El DC y NTDS.dit</h3>
+          <p class="yt">NTDS.dit: el archivo MÁS valioso de tu empresa 💎</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="03_controlador-de-dominio-ntds.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Usuarios, Grupos y OUs en Active Directory 📂&quot;, &quot;d&quot;: &quot;La diferencia entre un grupo y una unidad organizativa, explicada con un colegio.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ActiveDirectory #OU #Grupos&quot;}">
+        <video controls preload="none" poster="04_usuarios-grupos-ous.png" src="04_usuarios-grupos-ous.mp4"></video>
+        <div class="info">
+          <span class="num">#04 · 46.9 s</span>
+          <h3>Usuarios, grupos y OUs</h3>
+          <p class="yt">Usuarios, Grupos y OUs en Active Directory 📂</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="04_usuarios-grupos-ous.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;GPO explicadas: el mando a distancia de tu red 🎮&quot;, &quot;d&quot;: &quot;Qué son las directivas de grupo, para qué sirven y por qué un atacante con permisos sobre una GPO puede controlar cientos de equipos.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #GPO #GroupPolicy #Windows&quot;}">
+        <video controls preload="none" poster="05_gpo-directivas-de-grupo.png" src="05_gpo-directivas-de-grupo.mp4"></video>
+        <div class="info">
+          <span class="num">#05 · 46.7 s</span>
+          <h3>GPO: las normas de la casa</h3>
+          <p class="yt">GPO explicadas: el mando a distancia de tu red 🎮</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="05_gpo-directivas-de-grupo.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;LDAP explicado: la guía telefónica de tu empresa 📖&quot;, &quot;d&quot;: &quot;Qué es LDAP, qué puertos usa y por qué cualquier usuario puede leer casi todo el directorio.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #LDAP #Enumeración #ActiveDirectory&quot;}">
+        <video controls preload="none" poster="06_ldap-guia-telefonica.png" src="06_ldap-guia-telefonica.mp4"></video>
+        <div class="info">
+          <span class="num">#06 · 52.3 s</span>
+          <h3>LDAP: la guía telefónica</h3>
+          <p class="yt">LDAP explicado: la guía telefónica de tu empresa 📖</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="06_ldap-guia-telefonica.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Los 5 grupos más PELIGROSOS de Active Directory 👑&quot;, &quot;d&quot;: &quot;Domain Admins, Enterprise Admins y otros grupos que dan control total. Algunos te sorprenderán.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #DomainAdmins #PrivilegeEscalation #ActiveDirectory&quot;}">
+        <video controls preload="none" poster="07_grupos-privilegiados.png" src="07_grupos-privilegiados.mp4"></video>
+        <div class="info">
+          <span class="num">#07 · 51.6 s</span>
+          <h3>Los grupos más peligrosos</h3>
+          <p class="yt">Los 5 grupos más PELIGROSOS de Active Directory 👑</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="07_grupos-privilegiados.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Trusts en Active Directory: el puente que usan los atacantes 🌉&quot;, &quot;d&quot;: &quot;Qué son las relaciones de confianza entre dominios y bosques, su dirección, y cómo SID filtering te protege.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Trusts #ActiveDirectory #SIDFiltering&quot;}">
+        <video controls preload="none" poster="08_relaciones-de-confianza.png" src="08_relaciones-de-confianza.mp4"></video>
+        <div class="info">
+          <span class="num">#08 · 50.4 s</span>
+          <h3>Trusts: relaciones de confianza</h3>
+          <p class="yt">Trusts en Active Directory: el puente que usan los atacantes 🌉</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="08_relaciones-de-confianza.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article></div>
+    </section>
+    <section style="--acc: var(--violet)">
+      <h2><span class="dot"></span>AUTENTICACIÓN</h2>
+      <div class="grid">
+      <article class="card" data-meta="{&quot;t&quot;: &quot;NTLM explicado: el reto y la respuesta 🔐&quot;, &quot;d&quot;: &quot;Cómo funciona la autenticación NTLM (desafío-respuesta) y por qué sigue siendo un problema de seguridad.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #NTLM #Autenticación #Windows&quot;}">
+        <video controls preload="none" poster="09_ntlm-explicado.png" src="09_ntlm-explicado.mp4"></video>
+        <div class="info">
+          <span class="num">#09 · 56.3 s</span>
+          <h3>NTLM explicado</h3>
+          <p class="yt">NTLM explicado: el reto y la respuesta 🔐</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="09_ntlm-explicado.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Kerberos explicado con un PARQUE DE ATRACCIONES 🎢&quot;, &quot;d&quot;: &quot;TGT, TGS y KDC explicados de forma sencilla. La base para entender Kerberoasting, Golden Ticket y Pass-the-Ticket.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Kerberos #TGT #TGS&quot;}">
+        <video controls preload="none" poster="10_kerberos-parque-atracciones.png" src="10_kerberos-parque-atracciones.mp4"></video>
+        <div class="info">
+          <span class="num">#10 · 67.5 s</span>
+          <h3>Kerberos: el parque de atracciones</h3>
+          <p class="yt">Kerberos explicado con un PARQUE DE ATRACCIONES 🎢</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="10_kerberos-parque-atracciones.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;¿Qué es un hash NT? Por qué vale lo mismo que tu contraseña #️⃣&quot;, &quot;d&quot;: &quot;Cómo Windows guarda las contraseñas, por qué no lleva sal y qué implica para la seguridad.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #NTLM #Hash #Contraseñas&quot;}">
+        <video controls preload="none" poster="11_hash-nt.png" src="11_hash-nt.mp4"></video>
+        <div class="info">
+          <span class="num">#11 · 55.8 s</span>
+          <h3>El hash NT</h3>
+          <p class="yt">¿Qué es un hash NT? Por qué vale lo mismo que tu contraseña #️⃣</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="11_hash-nt.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;SPN y cuentas de servicio: el eslabón débil 🔗&quot;, &quot;d&quot;: &quot;Qué es un Service Principal Name, por qué las cuentas de servicio son objetivo prioritario y cómo protegerlas con gMSA.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #SPN #ServiceAccounts #gMSA&quot;}">
+        <video controls preload="none" poster="12_spn-cuentas-servicio.png" src="12_spn-cuentas-servicio.mp4"></video>
+        <div class="info">
+          <span class="num">#12 · 43.9 s</span>
+          <h3>SPN y cuentas de servicio</h3>
+          <p class="yt">SPN y cuentas de servicio: el eslabón débil 🔗</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="12_spn-cuentas-servicio.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;LSASS: el proceso que todos los atacantes quieren volcar 🧠&quot;, &quot;d&quot;: &quot;Qué guarda LSASS en memoria, por qué los atacantes lo vuelcan y cómo protegerlo con Credential Guard y RunAsPPL.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #LSASS #Mimikatz #CredentialGuard&quot;}">
+        <video controls preload="none" poster="13_lsass-credenciales-memoria.png" src="13_lsass-credenciales-memoria.mp4"></video>
+        <div class="info">
+          <span class="num">#13 · 49.5 s</span>
+          <h3>LSASS: credenciales en memoria</h3>
+          <p class="yt">LSASS: el proceso que todos los atacantes quieren volcar 🧠</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="13_lsass-credenciales-memoria.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Kerberos vs NTLM: ¿cuál es más seguro? ⚖️&quot;, &quot;d&quot;: &quot;Comparativa directa entre los dos protocolos de autenticación de Windows y por qué Microsoft quiere retirar NTLM.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Kerberos #NTLM #Comparativa&quot;}">
+        <video controls preload="none" poster="14_kerberos-vs-ntlm.png" src="14_kerberos-vs-ntlm.mp4"></video>
+        <div class="info">
+          <span class="num">#14 · 42.4 s</span>
+          <h3>Kerberos vs NTLM</h3>
+          <p class="yt">Kerberos vs NTLM: ¿cuál es más seguro? ⚖️</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="14_kerberos-vs-ntlm.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article></div>
+    </section>
+    <section style="--acc: var(--red)">
+      <h2><span class="dot"></span>ATAQUES</h2>
+      <div class="grid">
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Así hackean una empresa con Active Directory (paso a paso) ⛓️&quot;, &quot;d&quot;: &quot;Las fases típicas de un ataque real contra AD: del correo de phishing al control total del dominio.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #KillChain #Ransomware #RedTeam&quot;}">
+        <video controls preload="none" poster="15_kill-chain-active-directory.png" src="15_kill-chain-active-directory.mp4"></video>
+        <div class="info">
+          <span class="num">#15 · 47.7 s</span>
+          <h3>La cadena de ataque en AD</h3>
+          <p class="yt">Así hackean una empresa con Active Directory (paso a paso) ⛓️</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="15_kill-chain-active-directory.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;BloodHound: el GPS de los atacantes en Active Directory 🐕&quot;, &quot;d&quot;: &quot;Cómo BloodHound convierte los permisos de AD en un mapa de rutas hacia Domain Admin, y cómo usarlo para defenderte.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #BloodHound #AttackPath #Enumeración&quot;}">
+        <video controls preload="none" poster="16_bloodhound-caminos-de-ataque.png" src="16_bloodhound-caminos-de-ataque.mp4"></video>
+        <div class="info">
+          <span class="num">#16 · 50.6 s</span>
+          <h3>BloodHound: caminos de ataque</h3>
+          <p class="yt">BloodHound: el GPS de los atacantes en Active Directory 🐕</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="16_bloodhound-caminos-de-ataque.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;LLMNR Poisoning: te roban el hash por escribir mal un nombre 📢&quot;, &quot;d&quot;: &quot;Cómo un atacante en la red local responde a peticiones LLMNR/NBT-NS y captura hashes NetNTLMv2. Y cómo desactivarlo.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #LLMNR #Responder #NTLM&quot;}">
+        <video controls preload="none" poster="17_llmnr-poisoning.png" src="17_llmnr-poisoning.mp4"></video>
+        <div class="info">
+          <span class="num">#17 · 66.9 s</span>
+          <h3>LLMNR Poisoning</h3>
+          <p class="yt">LLMNR Poisoning: te roban el hash por escribir mal un nombre 📢</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="17_llmnr-poisoning.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;NTLM Relay: el ataque del intermediario 🔁&quot;, &quot;d&quot;: &quot;Cómo un atacante reenvía tu autenticación NTLM a otro servidor sin conocer tu contraseña, y por qué la firma SMB/LDAP lo frena.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #NTLMRelay #SMBSigning #MITM&quot;}">
+        <video controls preload="none" poster="18_ntlm-relay.png" src="18_ntlm-relay.mp4"></video>
+        <div class="info">
+          <span class="num">#18 · 49.5 s</span>
+          <h3>NTLM Relay</h3>
+          <p class="yt">NTLM Relay: el ataque del intermediario 🔁</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="18_ntlm-relay.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Password Spraying: 1 contraseña contra 1.000 usuarios 🌧️&quot;, &quot;d&quot;: &quot;Por qué los atacantes prueban una sola contraseña contra todos los usuarios en vez de muchas contra uno, y cómo detectarlo.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #PasswordSpraying #BruteForce #Lockout&quot;}">
+        <video controls preload="none" poster="19_password-spraying.png" src="19_password-spraying.mp4"></video>
+        <div class="info">
+          <span class="num">#19 · 62.9 s</span>
+          <h3>Password Spraying</h3>
+          <p class="yt">Password Spraying: 1 contraseña contra 1.000 usuarios 🌧️</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="19_password-spraying.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;AS-REP Roasting: la casilla que regala contraseñas ☑️&quot;, &quot;d&quot;: &quot;Cómo una opción olvidada en Active Directory permite obtener material crackeable sin ni siquiera tener credenciales.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ASREPRoasting #Kerberos #Preauth&quot;}">
+        <video controls preload="none" poster="20_as-rep-roasting.png" src="20_as-rep-roasting.mp4"></video>
+        <div class="info">
+          <span class="num">#20 · 52.9 s</span>
+          <h3>AS-REP Roasting</h3>
+          <p class="yt">AS-REP Roasting: la casilla que regala contraseñas ☑️</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="20_as-rep-roasting.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Kerberoasting explicado en 60 segundos 🔥&quot;, &quot;d&quot;: &quot;Cómo cualquier usuario del dominio puede pedir tickets de servicio y crackearlos offline, y cómo evitarlo con gMSA y AES.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Kerberoasting #Kerberos #RedTeam&quot;}">
+        <video controls preload="none" poster="21_kerberoasting.png" src="21_kerberoasting.mp4"></video>
+        <div class="info">
+          <span class="num">#21 · 59.4 s</span>
+          <h3>Kerberoasting</h3>
+          <p class="yt">Kerberoasting explicado en 60 segundos 🔥</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="21_kerberoasting.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Pass-the-Hash: entrar sin saber la contraseña #️⃣&quot;, &quot;d&quot;: &quot;Cómo un hash NT robado permite autenticarse en otros equipos, y por qué LAPS y el modelo de niveles lo frenan.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #PassTheHash #LateralMovement #LAPS&quot;}">
+        <video controls preload="none" poster="22_pass-the-hash.png" src="22_pass-the-hash.mp4"></video>
+        <div class="info">
+          <span class="num">#22 · 49.0 s</span>
+          <h3>Pass-the-Hash</h3>
+          <p class="yt">Pass-the-Hash: entrar sin saber la contraseña #️⃣</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="22_pass-the-hash.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Pass-the-Ticket: robar la pulsera de Kerberos 🎫&quot;, &quot;d&quot;: &quot;Cómo se roban tickets Kerberos de memoria y se reutilizan en otra máquina, y cómo limitar el daño.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #PassTheTicket #Kerberos #Rubeus&quot;}">
+        <video controls preload="none" poster="23_pass-the-ticket.png" src="23_pass-the-ticket.mp4"></video>
+        <div class="info">
+          <span class="num">#23 · 46.7 s</span>
+          <h3>Pass-the-Ticket</h3>
+          <p class="yt">Pass-the-Ticket: robar la pulsera de Kerberos 🎫</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="23_pass-the-ticket.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;DCSync: hacerse pasar por un controlador de dominio 🪞&quot;, &quot;d&quot;: &quot;Cómo un atacante con permisos de replicación pide todos los hashes del dominio sin tocar el disco del DC.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #DCSync #Mimikatz #Replicación&quot;}">
+        <video controls preload="none" poster="24_dcsync.png" src="24_dcsync.mp4"></video>
+        <div class="info">
+          <span class="num">#24 · 62.1 s</span>
+          <h3>DCSync</h3>
+          <p class="yt">DCSync: hacerse pasar por un controlador de dominio 🪞</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="24_dcsync.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Golden Ticket: el pase VIP eterno de Active Directory 🎟️&quot;, &quot;d&quot;: &quot;Qué es un Golden Ticket, por qué da persistencia casi total y cómo se mitiga reseteando krbtgt dos veces.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #GoldenTicket #krbtgt #Persistencia&quot;}">
+        <video controls preload="none" poster="25_golden-ticket.png" src="25_golden-ticket.mp4"></video>
+        <div class="info">
+          <span class="num">#25 · 49.0 s</span>
+          <h3>Golden Ticket</h3>
+          <p class="yt">Golden Ticket: el pase VIP eterno de Active Directory 🎟️</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="25_golden-ticket.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Silver Ticket: el ataque que el DC nunca ve 🥈&quot;, &quot;d&quot;: &quot;Cómo se falsifica un ticket de servicio con el hash de la cuenta del servicio, y por qué es tan sigiloso.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #SilverTicket #Kerberos #Sigilo&quot;}">
+        <video controls preload="none" poster="26_silver-ticket.png" src="26_silver-ticket.mp4"></video>
+        <div class="info">
+          <span class="num">#26 · 50.6 s</span>
+          <h3>Silver Ticket</h3>
+          <p class="yt">Silver Ticket: el ataque que el DC nunca ve 🥈</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="26_silver-ticket.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Abuso de ACLs: el permiso olvidado que te hace admin 🔓&quot;, &quot;d&quot;: &quot;GenericAll, WriteDACL, ForceChangePassword: permisos peligrosos en AD y cómo encontrarlos antes que un atacante.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ACL #GenericAll #WriteDACL&quot;}">
+        <video controls preload="none" poster="27_abuso-de-acls.png" src="27_abuso-de-acls.mp4"></video>
+        <div class="info">
+          <span class="num">#27 · 52.2 s</span>
+          <h3>Abuso de ACLs</h3>
+          <p class="yt">Abuso de ACLs: el permiso olvidado que te hace admin 🔓</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="27_abuso-de-acls.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Delegación NO restringida: el servidor que guarda tus llaves 🗝️&quot;, &quot;d&quot;: &quot;Por qué un servidor con delegación sin restricciones guarda los TGT de quien se conecta y cómo se abusa para comprometer el dominio.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Delegation #Kerberos #PrinterBug&quot;}">
+        <video controls preload="none" poster="28_delegacion-no-restringida.png" src="28_delegacion-no-restringida.mp4"></video>
+        <div class="info">
+          <span class="num">#28 · 49.0 s</span>
+          <h3>Delegación no restringida</h3>
+          <p class="yt">Delegación NO restringida: el servidor que guarda tus llaves 🗝️</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="28_delegacion-no-restringida.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;ADCS ESC1: un certificado que te convierte en admin 📜&quot;, &quot;d&quot;: &quot;Cómo una plantilla de certificados mal configurada permite pedir un certificado a nombre de un administrador.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ADCS #ESC1 #Certificados&quot;}">
+        <video controls preload="none" poster="29_adcs-esc1.png" src="29_adcs-esc1.mp4"></video>
+        <div class="info">
+          <span class="num">#29 · 54.7 s</span>
+          <h3>ADCS ESC1: certificados</h3>
+          <p class="yt">ADCS ESC1: un certificado que te convierte en admin 📜</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="29_adcs-esc1.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;cpassword: la contraseña olvidada en SYSVOL 📁&quot;, &quot;d&quot;: &quot;Por qué las Group Policy Preferences antiguas guardaban contraseñas que cualquiera puede descifrar, y cómo buscarlas en tu dominio.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #GPP #SYSVOL #cpassword&quot;}">
+        <video controls preload="none" poster="30_gpp-cpassword.png" src="30_gpp-cpassword.mp4"></video>
+        <div class="info">
+          <span class="num">#30 · 45.2 s</span>
+          <h3>GPP: contraseñas en SYSVOL</h3>
+          <p class="yt">cpassword: la contraseña olvidada en SYSVOL 📁</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="30_gpp-cpassword.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article></div>
+    </section>
+    <section style="--acc: var(--green)">
+      <h2><span class="dot"></span>DEFENSA</h2>
+      <div class="grid">
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Tiering: la regla que frena el 80% de los ataques a AD 🏗️&quot;, &quot;d&quot;: &quot;El modelo de niveles (Tier 0, 1 y 2) explicado con un edificio, y la regla de oro que impide que las credenciales de admin acaben en un PC infectado.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Tiering #Tier0 #BlueTeam&quot;}">
+        <video controls preload="none" poster="31_modelo-de-niveles-tiering.png" src="31_modelo-de-niveles-tiering.mp4"></video>
+        <div class="info">
+          <span class="num">#31 · 45.7 s</span>
+          <h3>Modelo de niveles (Tiering)</h3>
+          <p class="yt">Tiering: la regla que frena el 80% de los ataques a AD 🏗️</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="31_modelo-de-niveles-tiering.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;LAPS: la herramienta GRATIS que frena el movimiento lateral 🔁&quot;, &quot;d&quot;: &quot;Windows LAPS gestiona una contraseña de administrador local distinta y rotatoria en cada equipo. Cómo funciona y por qué es obligatoria.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #LAPS #PassTheHash #Windows&quot;}">
+        <video controls preload="none" poster="32_laps.png" src="32_laps.mp4"></video>
+        <div class="info">
+          <span class="num">#32 · 43.0 s</span>
+          <h3>LAPS</h3>
+          <p class="yt">LAPS: la herramienta GRATIS que frena el movimiento lateral 🔁</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="32_laps.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;¿Cuánto tarda en romperse tu contraseña? 📏&quot;, &quot;d&quot;: &quot;Comparativa del tiempo de fuerza bruta según longitud con hash NT y una GPU moderna. Spoiler: la longitud gana a la complejidad.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Contraseñas #Passphrase #Hashcat&quot;}">
+        <video controls preload="none" poster="33_contrasenas-longitud.png" src="33_contrasenas-longitud.mp4"></video>
+        <div class="info">
+          <span class="num">#33 · 52.2 s</span>
+          <h3>Longitud &gt; complejidad</h3>
+          <p class="yt">¿Cuánto tarda en romperse tu contraseña? 📏</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="33_contrasenas-longitud.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Protected Users: el grupo que blinda a tus administradores 🛡️&quot;, &quot;d&quot;: &quot;Qué hace el grupo Protected Users de Active Directory y por qué todas tus cuentas privilegiadas deberían estar dentro.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ProtectedUsers #Hardening #Kerberos&quot;}">
+        <video controls preload="none" poster="34_protected-users.png" src="34_protected-users.mp4"></video>
+        <div class="info">
+          <span class="num">#34 · 37.4 s</span>
+          <h3>Protected Users</h3>
+          <p class="yt">Protected Users: el grupo que blinda a tus administradores 🛡️</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="34_protected-users.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;gMSA: cuentas de servicio que se protegen solas 🤖&quot;, &quot;d&quot;: &quot;Las Group Managed Service Accounts eliminan las contraseñas débiles de servicios y matan el Kerberoasting.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #gMSA #Kerberoasting #ServiceAccounts&quot;}">
+        <video controls preload="none" poster="35_gmsa.png" src="35_gmsa.mp4"></video>
+        <div class="info">
+          <span class="num">#35 · 45.3 s</span>
+          <h3>gMSA</h3>
+          <p class="yt">gMSA: cuentas de servicio que se protegen solas 🤖</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="35_gmsa.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;3 configuraciones que cortan el robo de hashes en tu red 🚪&quot;, &quot;d&quot;: &quot;Desactivar LLMNR y NBT-NS y exigir firma SMB y LDAP: tres cambios que neutralizan Responder y NTLM Relay.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #LLMNR #SMBSigning #Hardening&quot;}">
+        <video controls preload="none" poster="36_cerrar-llmnr-smb-signing.png" src="36_cerrar-llmnr-smb-signing.mp4"></video>
+        <div class="info">
+          <span class="num">#36 · 46.3 s</span>
+          <h3>Cierra las puertas de red</h3>
+          <p class="yt">3 configuraciones que cortan el robo de hashes en tu red 🚪</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="36_cerrar-llmnr-smb-signing.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Los 6 Event IDs que delatan un ataque a Active Directory 🚨&quot;, &quot;d&quot;: &quot;4625, 4768, 4769, 4662, 4728 y 5136: qué significan y qué ataque delatan.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #EventID #SIEM #Detección&quot;}">
+        <video controls preload="none" poster="37_eventos-clave-deteccion.png" src="37_eventos-clave-deteccion.mp4"></video>
+        <div class="info">
+          <span class="num">#37 · 64.2 s</span>
+          <h3>Los eventos que debes vigilar</h3>
+          <p class="yt">Los 6 Event IDs que delatan un ataque a Active Directory 🚨</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="37_eventos-clave-deteccion.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Honeytokens: pon trampas a los atacantes en tu AD 🍯&quot;, &quot;d&quot;: &quot;Cuentas y credenciales falsas que nadie debería usar: si alguien las toca, tienes una alerta casi sin falsos positivos.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Honeytoken #Deception #BlueTeam&quot;}">
+        <video controls preload="none" poster="38_honeytokens-cuentas-trampa.png" src="38_honeytokens-cuentas-trampa.mp4"></video>
+        <div class="info">
+          <span class="num">#38 · 42.3 s</span>
+          <h3>Honeytokens: trampas</h3>
+          <p class="yt">Honeytokens: pon trampas a los atacantes en tu AD 🍯</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="38_honeytokens-cuentas-trampa.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Cómo resetear krbtgt (y por qué DOS veces) 👑&quot;, &quot;d&quot;: &quot;El procedimiento para invalidar Golden Tickets: resetear la contraseña de krbtgt dos veces, respetando la replicación.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #krbtgt #GoldenTicket #IncidentResponse&quot;}">
+        <video controls preload="none" poster="39_reset-krbtgt.png" src="39_reset-krbtgt.mp4"></video>
+        <div class="info">
+          <span class="num">#39 · 44.5 s</span>
+          <h3>Reset de krbtgt</h3>
+          <p class="yt">Cómo resetear krbtgt (y por qué DOS veces) 👑</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="39_reset-krbtgt.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-meta="{&quot;t&quot;: &quot;Checklist DEFINITIVA para proteger Active Directory ✅&quot;, &quot;d&quot;: &quot;Resumen de toda la serie: las medidas que más reducen el riesgo en Active Directory, en un minuto.\n\n⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.\n\n#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Hardening #Checklist #BlueTeam&quot;}">
+        <video controls preload="none" poster="40_checklist-hardening-ad.png" src="40_checklist-hardening-ad.mp4"></video>
+        <div class="info">
+          <span class="num">#40 · 45.5 s</span>
+          <h3>Checklist definitiva</h3>
+          <p class="yt">Checklist DEFINITIVA para proteger Active Directory ✅</p>
+          <div class="btns">
+            <button data-copy="t">Copiar título</button>
+            <button data-copy="d">Copiar descripción</button>
+            <a href="40_checklist-hardening-ad.txt" target="_blank">Guion</a>
+          </div>
+        </div>
+      </article></div>
+    </section>
+</main>
+<script>
+  const root = document.documentElement, btn = document.getElementById('theme');
+  const apply = t => { root.dataset.theme = t; btn.textContent = t === 'dark' ? '☀️ Modo claro' : '🌙 Modo oscuro';
+                        localStorage.setItem('theme', t); };
+  apply(localStorage.getItem('theme') || 'dark');
+  btn.onclick = () => apply(root.dataset.theme === 'dark' ? 'light' : 'dark');
+  document.querySelectorAll('[data-copy]').forEach(b => b.onclick = () => {
+    const m = JSON.parse(b.closest('.card').dataset.meta);
+    navigator.clipboard.writeText(m[b.dataset.copy]);
+    const o = b.textContent; b.textContent = '✔ Copiado'; setTimeout(() => b.textContent = o, 1200);
+  });
+  // solo un vídeo sonando a la vez
+  document.querySelectorAll('video').forEach(v => v.addEventListener('play', () =>
+    document.querySelectorAll('video').forEach(o => o !== v && o.pause())));
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Golden Ticket: el pase VIP eterno de Active Directory 🎟️
+
+DESCRIPCIÓN:
+Qué es un Golden Ticket, por qué da persistencia casi total y cómo se mitiga reseteando krbtgt dos veces.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #GoldenTicket #krbtgt #Persistencia
+
+DURACIÓN: 49.0 s
+
+GUION (locución):
+[  0.0s · hook] Imagina tener una máquina de imprimir pases VIP para todo el parque. Para siempre. Eso es un Golden Ticket.
+[  7.9s · analogy] En Kerberos, la pulsera, el TGT, va firmada con el sello de K R B T G T. Si robas ese sello, puedes fabricar pulseras falsas para cualquier persona y con la duración que quieras.
+[ 19.7s · diagram] El ataque: tras un DCSync, el atacante tiene el hash de K R B T G T. En su propio equipo fabrica un TGT diciendo que es administrador, y el controlador lo acepta porque la firma es válida.
+[ 31.7s · steps] Cómo deshacerte de él: resetea la contraseña de K R B T G T, espera a que replique y a que caduquen los tickets, y resetéala otra vez. Dos veces, porque el dominio recuerda la contraseña anterior.
+[ 43.8s · outro] Sígueme: en el siguiente, su hermano silencioso, el Silver Ticket.

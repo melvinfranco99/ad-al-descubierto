@@ -1,0 +1,16 @@
+TÍTULO YOUTUBE: Protected Users: el grupo que blinda a tus administradores 🛡️
+
+DESCRIPCIÓN:
+Qué hace el grupo Protected Users de Active Directory y por qué todas tus cuentas privilegiadas deberían estar dentro.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ProtectedUsers #Hardening #Kerberos
+
+DURACIÓN: 37.4 s
+
+GUION (locución):
+[  0.0s · hook] Existe un grupo en Active Directory que blinda a tus administradores con un solo clic. Y casi nadie lo usa.
+[  7.3s · checklist] Al meter una cuenta en Protected Users: ya no puede usar NTLM, Kerberos no usa cifrados débiles como RC4 o DES, no se puede delegar, su TGT dura solo cuatro horas y no quedan credenciales cacheadas en los equipos.
+[ 20.4s · compare] Pero cuidado: no metas cuentas de servicio ni de equipo, y prueba antes, porque las aplicaciones que dependen de NTLM fallarán. Empieza por los admins del dominio y amplía poco a poco.
+[ 32.0s · outro] Sígueme: en el siguiente, cuentas de servicio que cambian solas de contraseña.

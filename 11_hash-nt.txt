@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: ¿Qué es un hash NT? Por qué vale lo mismo que tu contraseña #️⃣
+
+DESCRIPCIÓN:
+Cómo Windows guarda las contraseñas, por qué no lleva sal y qué implica para la seguridad.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #NTLM #Hash #Contraseñas
+
+DURACIÓN: 55.8 s
+
+GUION (locución):
+[  0.0s · hook] Windows no guarda tu contraseña. Guarda un hash. Pero ese hash vale exactamente lo mismo.
+[  7.6s · diagram] Un hash es una huella. Tu contraseña entra en una función matemática y sale una cadena fija. No se puede dar marcha atrás, pero sí probar contraseñas hasta que la huella coincida.
+[ 19.0s · compare] El problema del hash NT: no lleva sal, así que dos personas con la misma contraseña tienen el mismo hash. Es rapidísimo de calcular, ideal para crackear. Y con NTLM sirve para entrar directamente. Defensa: contraseñas largas, Credential Guard y reducir NTLM.
+[ 36.8s · bars] Para hacerte una idea, una GPU moderna prueba muchísimos más hashes NT por segundo que de otros formatos más lentos. Más de cien mil millones por segundo con NT, frente a unos pocos miles con algoritmos lentos como bcrypt.
+[ 50.9s · outro] Sígueme: en el siguiente, los SPN y las cuentas de servicio.

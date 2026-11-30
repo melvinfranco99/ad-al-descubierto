@@ -1,0 +1,18 @@
+TÍTULO YOUTUBE: LDAP explicado: la guía telefónica de tu empresa 📖
+
+DESCRIPCIÓN:
+Qué es LDAP, qué puertos usa y por qué cualquier usuario puede leer casi todo el directorio.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #LDAP #Enumeración #ActiveDirectory
+
+DURACIÓN: 52.3 s
+
+GUION (locución):
+[  0.0s · hook] Con un usuario normal puedes leer casi todo Active Directory. No es un fallo, es como funciona LDAP.
+[  7.5s · analogy] LDAP es como una guía telefónica. Buscas un nombre y te da sus datos. Buscas una sección y te da todos sus miembros. Y cualquiera con la guía puede consultarla.
+[ 19.2s · table] Los puertos que debes conocer: trescientos ochenta y nueve para LDAP, seiscientos treinta y seis para LDAP cifrado y tres mil doscientos sesenta y ocho para el catálogo global.
+[ 29.6s · terminal] Por eso lo primero que hace un atacante es preguntar: dame todos los usuarios, dame los administradores y dame las cuentas con servicios.
+[ 37.8s · compare] Defensa: no guardes contraseñas en la descripción, ni dejes LDAP sin firma. Exige firma LDAP y channel binding, y vigila consultas masivas.
+[ 48.0s · outro] Sígueme para saber quiénes son los objetivos más valiosos.

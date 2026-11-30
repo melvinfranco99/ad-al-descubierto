@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Cómo resetear krbtgt (y por qué DOS veces) 👑
+
+DESCRIPCIÓN:
+El procedimiento para invalidar Golden Tickets: resetear la contraseña de krbtgt dos veces, respetando la replicación.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #krbtgt #GoldenTicket #IncidentResponse
+
+DURACIÓN: 44.5 s
+
+GUION (locución):
+[  0.0s · hook] Si alguien robó el hash de K R B T G T, cambiar tu contraseña no sirve de nada. Hay que resetear esta cuenta. Y dos veces.
+[  9.5s · analogy] Es como cambiar la cerradura de un edificio cuando el sistema acepta la llave actual y la anterior. Si solo la cambias una vez, la copia del ladrón sigue siendo la anterior, y sigue funcionando.
+[ 20.6s · steps] El procedimiento: primer reset, esperar a que replique a todos los controladores y a que caduquen los tickets, más de diez horas, segundo reset y verificar. Microsoft ofrece un script oficial para hacerlo de forma segura.
+[ 33.5s · statement] Consejo: hazlo también de forma periódica, por ejemplo cada seis meses, aunque no haya incidente.
+[ 40.1s · outro] Sígueme: el último episodio es la checklist definitiva.

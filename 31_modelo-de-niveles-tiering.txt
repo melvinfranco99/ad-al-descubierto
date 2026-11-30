@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Tiering: la regla que frena el 80% de los ataques a AD 🏗️
+
+DESCRIPCIÓN:
+El modelo de niveles (Tier 0, 1 y 2) explicado con un edificio, y la regla de oro que impide que las credenciales de admin acaben en un PC infectado.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Tiering #Tier0 #BlueTeam
+
+DURACIÓN: 45.7 s
+
+GUION (locución):
+[  0.0s · hook] La mayoría de dominios caen por lo mismo: un administrador que inicia sesión donde no debe. La solución es el modelo de niveles.
+[  8.4s · table] Se divide en tres niveles: el nivel cero son los controladores, la entidad certificadora y sus admins. El nivel uno, los servidores y aplicaciones. Y el nivel dos, los PC de los usuarios.
+[ 21.0s · diagram] La regla de oro: una cuenta de nivel superior nunca inicia sesión en un nivel inferior. Si un admin del dominio entra en un PC infectado, su credencial queda expuesta. Con niveles, cada uno tiene su cuenta.
+[ 34.0s · statement] Microsoft hoy lo llama modelo de acceso empresarial, pero la idea es la misma: aislar lo que controla el dominio.
+[ 40.8s · outro] Sígueme: en el siguiente, la herramienta gratis que mata el Pass-the-Hash.

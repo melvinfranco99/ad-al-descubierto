@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: BloodHound: el GPS de los atacantes en Active Directory 🐕
+
+DESCRIPCIÓN:
+Cómo BloodHound convierte los permisos de AD en un mapa de rutas hacia Domain Admin, y cómo usarlo para defenderte.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #BloodHound #AttackPath #Enumeración
+
+DURACIÓN: 50.6 s
+
+GUION (locución):
+[  0.0s · hook] Los defensores piensan en listas. Los atacantes piensan en grafos. Y su GPS se llama BloodHound.
+[  8.2s · diagram] BloodHound recoge usuarios, grupos, sesiones y permisos, y busca un camino. Ana es miembro de Soporte. Soporte puede cambiar la contraseña de Luis. Luis es admin local del servidor 3. En ese servidor hay una sesión abierta de un admin del dominio. Camino encontrado.
+[ 27.4s · analogy] Es como un mapa del metro: cada estación es un usuario o un equipo, y cada línea es un permiso que te lleva a la siguiente.
+[ 34.6s · compare] Lo mejor: los defensores también pueden usarlo. Ejecútalo en tu dominio y corta los caminos más cortos hacia el nivel cero: quita permisos heredados y limpia sesiones de administradores.
+[ 45.7s · outro] Sígueme: en el próximo, cómo te roban hashes sin tocar tu PC.

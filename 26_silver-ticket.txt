@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Silver Ticket: el ataque que el DC nunca ve 🥈
+
+DESCRIPCIÓN:
+Cómo se falsifica un ticket de servicio con el hash de la cuenta del servicio, y por qué es tan sigiloso.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #SilverTicket #Kerberos #Sigilo
+
+DURACIÓN: 50.6 s
+
+GUION (locución):
+[  0.0s · hook] Golden Ticket abre todas las puertas. Silver Ticket abre solo una, pero el controlador de dominio ni se entera.
+[  7.8s · table] La diferencia: el Golden falsifica el TGT con el hash de K R B T G T. El Silver falsifica un ticket de servicio con el hash de la cuenta del servicio. El Golden da acceso a todo, el Silver a un servicio. Y el Silver no pasa por el controlador.
+[ 23.7s · diagram] Por eso es tan silencioso: el atacante fabrica el ticket y se lo presenta directamente al servidor, sin pedir nada al controlador de dominio. No hay evento 4769 que vigilar.
+[ 35.6s · checklist] Defensa: cuentas de servicio con gMSA, que rotan la contraseña, rota también las contraseñas de las cuentas de equipo y activa la validación del PAC donde sea posible.
+[ 45.7s · outro] Sígueme: en el siguiente, cuando un simple permiso te hace admin.

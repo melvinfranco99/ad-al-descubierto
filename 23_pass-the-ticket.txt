@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Pass-the-Ticket: robar la pulsera de Kerberos 🎫
+
+DESCRIPCIÓN:
+Cómo se roban tickets Kerberos de memoria y se reutilizan en otra máquina, y cómo limitar el daño.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #PassTheTicket #Kerberos #Rubeus
+
+DURACIÓN: 46.7 s
+
+GUION (locución):
+[  0.0s · hook] Si te roban la pulsera del parque, pueden subir a las atracciones como si fueran tú. Esto es Pass-the-Ticket.
+[  7.2s · diagram] El ataque: el atacante controla un servidor donde un admin tiene sesión. Extrae sus tickets Kerberos de la memoria. Los inyecta en su propia sesión y accede a los recursos como si fuera ese admin.
+[ 19.5s · table] Diferencias con Pass-the-Hash: usa tickets en vez de hashes. Funciona con Kerberos, no con NTLM. Y tiene caducidad: el ticket dura unas horas.
+[ 30.3s · checklist] Defensa: mete a los administradores en Protected Users, que acorta los TGT a cuatro horas, no dejes sesiones de admin en servidores de menor nivel y vigila tickets usados desde equipos que no los pidieron.
+[ 41.6s · outro] Sígueme: el siguiente es DCSync, el ataque que copia todo el dominio.

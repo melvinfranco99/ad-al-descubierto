@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Checklist DEFINITIVA para proteger Active Directory ✅
+
+DESCRIPCIÓN:
+Resumen de toda la serie: las medidas que más reducen el riesgo en Active Directory, en un minuto.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Hardening #Checklist #BlueTeam
+
+DURACIÓN: 45.5 s
+
+GUION (locución):
+[  0.0s · hook] Si solo pudieras hacer diez cosas para proteger tu Active Directory, serían estas.
+[  5.6s · checklist] Uno, modelo de niveles. Dos, LAPS. Tres, MFA y contraseñas largas. Cuatro, gMSA en servicios. Cinco, Protected Users para admins.
+[ 19.2s · checklist] Seis, apaga LLMNR y NetBIOS. Siete, firma SMB y LDAP. Ocho, audita plantillas de certificados. Nueve, revisa permisos con BloodHound. Y diez, monitoriza los eventos clave en un SIEM.
+[ 36.2s · statement] Guarda este vídeo y compártelo con tu equipo de sistemas. Te lo agradecerán.
+[ 42.1s · outro] Sígueme para más series de ciberseguridad.

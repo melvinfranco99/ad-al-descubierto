@@ -1,0 +1,19 @@
+TÍTULO YOUTUBE: Kerberoasting explicado en 60 segundos 🔥
+
+DESCRIPCIÓN:
+Cómo cualquier usuario del dominio puede pedir tickets de servicio y crackearlos offline, y cómo evitarlo con gMSA y AES.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Kerberoasting #Kerberos #RedTeam
+
+DURACIÓN: 59.4 s
+
+GUION (locución):
+[  0.0s · hook] Con un usuario cualquiera del dominio puedes acabar con la contraseña de una cuenta de servicio. Se llama Kerberoasting.
+[  7.6s · diagram] El atacante pide al controlador un ticket para un servicio con SPN, por ejemplo SQL. El DC se lo da, porque cualquiera puede pedirlo. Ese ticket va cifrado con el hash de la cuenta de servicio, así que se lo lleva para crackearlo.
+[ 22.1s · crack] Con una GPU se prueban millones de contraseñas por segundo. Si la contraseña del servicio es débil, cae enseguida.
+[ 30.0s · compare] Defensa: nada de contraseñas cortas en servicios ni RC4. Usa cuentas gMSA, fuerza AES y alerta en el evento 4769 con cifrado RC4.
+[ 41.8s · quiz] Mini reto: ¿qué necesita el atacante para hacer Kerberoasting?
+[ 49.4s · quiz] La B: basta con cualquier usuario del dominio. Por eso es tan popular.
+[ 55.7s · outro] Sígueme para el siguiente: Pass-the-Hash.

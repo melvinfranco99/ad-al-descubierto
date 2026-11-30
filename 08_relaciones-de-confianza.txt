@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Trusts en Active Directory: el puente que usan los atacantes 🌉
+
+DESCRIPCIÓN:
+Qué son las relaciones de confianza entre dominios y bosques, su dirección, y cómo SID filtering te protege.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Trusts #ActiveDirectory #SIDFiltering
+
+DURACIÓN: 50.4 s
+
+GUION (locución):
+[  0.0s · hook] Tu dominio puede estar perfecto y aun así caer por culpa del dominio de otra empresa. Hablemos de trusts.
+[  7.1s · diagram] Un trust es un puente entre dominios. Si mi dominio confía en el tuyo, tus usuarios pueden acceder a mis recursos. Fíjate: la confianza va en un sentido y el acceso en el contrario.
+[ 19.0s · table] Tipos más comunes: padre e hijo dentro del bosque, automático y en ambos sentidos. Entre bosques, que se crea a mano. Y externo, hacia un dominio suelto.
+[ 30.2s · compare] El peligro: un trust dentro del bosque sin filtrado de SID permite saltar de un hijo al padre. Y un proveedor comprometido entra por el puente. Defensa: SID filtering activo en trusts externos, autenticación selectiva y revisar trusts antiguos que nadie usa.
+[ 45.5s · outro] Sígueme: en el próximo módulo vemos cómo se autentica todo esto.

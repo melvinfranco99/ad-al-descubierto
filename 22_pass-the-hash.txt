@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Pass-the-Hash: entrar sin saber la contraseña #️⃣
+
+DESCRIPCIÓN:
+Cómo un hash NT robado permite autenticarse en otros equipos, y por qué LAPS y el modelo de niveles lo frenan.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #PassTheHash #LateralMovement #LAPS
+
+DURACIÓN: 49.0 s
+
+GUION (locución):
+[  0.0s · hook] No necesito tu contraseña. Con tu hash me basta. Esto es Pass-the-Hash.
+[  6.7s · analogy] Es como una llave magnética: no hace falta saber el código si puedes clonar la tarjeta. El hash NT es esa tarjeta: NTLM la acepta tal cual.
+[ 16.6s · diagram] El caso típico: el atacante saca el hash del administrador local del PC 1. Ese mismo administrador, con la misma contraseña, existe en todos los PC. Así que entra en el PC 2, en el 3, y en el servidor.
+[ 30.7s · checklist] Defensa: LAPS, para que cada equipo tenga una contraseña de administrador local distinta. Bloquear el inicio remoto de cuentas locales. Credential Guard y modelo de niveles para que los hashes de admin no aparezcan donde no deben.
+[ 44.5s · outro] Sígueme: en el siguiente robamos tickets en vez de hashes.

@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Honeytokens: pon trampas a los atacantes en tu AD 🍯
+
+DESCRIPCIÓN:
+Cuentas y credenciales falsas que nadie debería usar: si alguien las toca, tienes una alerta casi sin falsos positivos.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Honeytoken #Deception #BlueTeam
+
+DURACIÓN: 42.3 s
+
+GUION (locución):
+[  0.0s · hook] ¿Y si en vez de buscar al atacante, haces que él mismo active la alarma? Honeytokens.
+[  6.3s · analogy] Es como dejar un billete marcado en la caja: nadie honrado lo toca. Si alguien lo usa, sabes que es un ladrón.
+[ 14.2s · table] Tres trampas clásicas: una cuenta falsa con SPN: si alguien pide su ticket, es Kerberoasting. Una cuenta admin falsa: si alguien intenta entrar, alarma. Y una contraseña falsa en una descripción: si alguien la prueba, ya sabes que te están leyendo el directorio.
+[ 30.2s · statement] Como nadie legítimo usa esas cuentas, cualquier actividad es sospechosa. Alerta casi sin ruido.
+[ 37.5s · outro] Sígueme: en el siguiente, cómo cerrar la puerta al Golden Ticket.

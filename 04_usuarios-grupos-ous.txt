@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Usuarios, Grupos y OUs en Active Directory 📂
+
+DESCRIPCIÓN:
+La diferencia entre un grupo y una unidad organizativa, explicada con un colegio.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ActiveDirectory #OU #Grupos
+
+DURACIÓN: 46.9 s
+
+GUION (locución):
+[  0.0s · hook] ¿Grupo o unidad organizativa? Mucha gente los confunde, y eso crea agujeros de seguridad.
+[  6.7s · analogy] Piensa en un colegio. Cada alumno es un usuario. La clase donde está sentado es la unidad organizativa: sirve para organizar y aplicar normas. Y el equipo de fútbol es un grupo: sirve para dar permisos, por ejemplo, acceso al campo.
+[ 22.3s · table] Resumiendo: la unidad organizativa sirve para organizar y aplicar directivas. El grupo sirve para dar permisos. Un usuario solo vive en una unidad organizativa, pero puede estar en muchos grupos.
+[ 34.8s · statement] El riesgo: grupos anidados dentro de grupos. Un becario puede acabar siendo administrador sin que nadie lo sepa.
+[ 42.4s · outro] Sígueme para ver cómo los atacantes encuentran esos caminos.

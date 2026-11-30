@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: AS-REP Roasting: la casilla que regala contraseñas ☑️
+
+DESCRIPCIÓN:
+Cómo una opción olvidada en Active Directory permite obtener material crackeable sin ni siquiera tener credenciales.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ASREPRoasting #Kerberos #Preauth
+
+DURACIÓN: 52.9 s
+
+GUION (locución):
+[  0.0s · hook] Hay una casilla en Active Directory que, si está marcada, regala material para crackear contraseñas. Sin necesitar usuario.
+[  8.6s · analogy] Normalmente, para recoger tu pulsera Kerberos primero demuestras quién eres. Es la preautenticación. Si está desactivada, cualquiera pide la pulsera en tu nombre y se lleva un sobre cifrado con tu contraseña.
+[ 21.5s · diagram] El ataque: el atacante pide un TGT para la cuenta vulnerable. El controlador responde sin comprobar nada. Parte de esa respuesta está cifrada con el hash del usuario y se crackea offline.
+[ 33.6s · checklist] Defensa: busca cuentas con la opción no requerir preautenticación Kerberos y desmárcala. Si alguna la necesita, contraseña de más de veinticinco caracteres. Y alerta en el evento 4768 con tipo de preautenticación cero.
+[ 48.4s · outro] Sígueme: el siguiente es su hermano mayor, Kerberoasting.

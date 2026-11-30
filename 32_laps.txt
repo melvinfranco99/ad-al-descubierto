@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: LAPS: la herramienta GRATIS que frena el movimiento lateral 🔁
+
+DESCRIPCIÓN:
+Windows LAPS gestiona una contraseña de administrador local distinta y rotatoria en cada equipo. Cómo funciona y por qué es obligatoria.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #LAPS #PassTheHash #Windows
+
+DURACIÓN: 43.0 s
+
+GUION (locución):
+[  0.0s · hook] Si todos tus equipos tienen la misma contraseña de administrador local, comprometer uno es comprometerlos todos. LAPS lo arregla gratis.
+[  8.8s · compare] Sin LAPS: la misma contraseña en mil equipos que nunca cambia. Con LAPS: cada equipo tiene una contraseña aleatoria distinta, que rota sola y se guarda en Active Directory, visible solo para quien debe.
+[ 20.9s · diagram] Resultado: el atacante saca el hash del administrador local del PC 1. Lo prueba en el PC 2 y en el servidor, pero no sirve. El movimiento lateral se corta.
+[ 32.2s · card] Lo mejor: Windows LAPS viene integrado en Windows desde dos mil veintitrés, puede cifrar la contraseña y guardarla también en Entra ID.
+[ 40.0s · outro] Sígueme para más defensas.

@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Abuso de ACLs: el permiso olvidado que te hace admin 🔓
+
+DESCRIPCIÓN:
+GenericAll, WriteDACL, ForceChangePassword: permisos peligrosos en AD y cómo encontrarlos antes que un atacante.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ACL #GenericAll #WriteDACL
+
+DURACIÓN: 52.2 s
+
+GUION (locución):
+[  0.0s · hook] Nadie te ha hecho administrador. Pero tienes un permiso que te permite hacerte administrador a ti mismo.
+[  6.7s · table] Cada objeto de Active Directory tiene una lista de permisos. Estos son los peligrosos: GenericAll, control total. WriteDACL, puedes darte cualquier permiso. ForceChangePassword, cambias la contraseña de otro. Y AddMember, te metes en un grupo.
+[ 24.2s · diagram] Un ejemplo: el grupo Helpdesk tiene GenericAll sobre el grupo Admins de IT, por un error de hace años. Un técnico comprometido se añade a ese grupo y ya es administrador.
+[ 34.3s · checklist] Defensa: audita las ACL con BloodHound o PingCastle, quita permisos heredados y de grupos amplios, protege los objetos de nivel cero con AdminSDHolder bien revisado y alerta en el evento 5136.
+[ 47.2s · outro] Sígueme: el siguiente es la delegación, una puerta trasera de diseño.

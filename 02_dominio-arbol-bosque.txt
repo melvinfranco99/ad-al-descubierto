@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Dominio vs Árbol vs Bosque en Active Directory 🌳
+
+DESCRIPCIÓN:
+La jerarquía de AD explicada con una analogía de empresas y franquicias. Y por qué el BOSQUE es la verdadera frontera de seguridad.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ActiveDirectory #Forest #Dominio
+
+DURACIÓN: 44.8 s
+
+GUION (locución):
+[  0.0s · hook] Dominio, árbol y bosque. Tres palabras que confunden a todo el mundo. Vamos a aclararlas en un minuto.
+[  8.3s · diagram] Un dominio es un grupo de usuarios y equipos con la misma base de datos, como empresa punto local. Si cuelgas dominios hijos que comparten nombre, como ventas punto empresa punto local, tienes un árbol. Y varios árboles juntos forman un bosque.
+[ 23.2s · analogy] Una analogía: el dominio es una tienda, el árbol es la cadena con el mismo nombre y el bosque es el grupo empresarial que agrupa varias cadenas.
+[ 31.6s · statement] Y lo más importante en seguridad: la frontera real es el bosque, no el dominio. Si comprometen un dominio hijo, el bosque entero está en peligro.
+[ 41.0s · outro] Sígueme para el siguiente: la joya de la corona.

@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Kerberos vs NTLM: ¿cuál es más seguro? ⚖️
+
+DESCRIPCIÓN:
+Comparativa directa entre los dos protocolos de autenticación de Windows y por qué Microsoft quiere retirar NTLM.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Kerberos #NTLM #Comparativa
+
+DURACIÓN: 42.4 s
+
+GUION (locución):
+[  0.0s · hook] Kerberos contra NTLM. ¿Cuál gana en seguridad? Tabla rápida.
+[  6.5s · table] Comparamos: Kerberos usa tickets, NTLM desafío y respuesta. Kerberos autentica también al servidor, NTLM no. Kerberos admite AES moderno. Y NTLM es vulnerable a relay y a pass-the-hash.
+[ 21.3s · statement] Microsoft ha anunciado que NTLM está obsoleto y que irá desapareciendo de Windows. El futuro es Kerberos.
+[ 29.2s · steps] Cómo empezar a quitarlo: audita dónde se usa NTLM, arregla las aplicaciones que dependen de él, bloquéalo por grupos y servidores y vigila lo que se rompe.
+[ 38.8s · outro] Sígueme: empieza el módulo de ataques.

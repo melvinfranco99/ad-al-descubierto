@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Así hackean una empresa con Active Directory (paso a paso) ⛓️
+
+DESCRIPCIÓN:
+Las fases típicas de un ataque real contra AD: del correo de phishing al control total del dominio.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #KillChain #Ransomware #RedTeam
+
+DURACIÓN: 47.7 s
+
+GUION (locución):
+[  0.0s · hook] Del correo de phishing a controlar toda la empresa. Así es la cadena de un ataque real a Active Directory.
+[  7.2s · steps] Primero, acceso inicial, normalmente un phishing. Después reconocimiento: mapear usuarios, grupos y permisos. Luego robo de credenciales. Movimiento lateral entre equipos. Escalada hasta administrador del dominio. Y por último persistencia, o el ransomware.
+[ 26.0s · stat] Y no es lento. En muchos informes de respuesta a incidentes, el paso de la intrusión a admin del dominio se mide en horas, no en semanas.
+[ 35.0s · statement] La buena noticia: cada fase es una oportunidad para cortarles el paso. En esta serie verás cada técnica y cómo detectarla.
+[ 43.4s · outro] Sígueme para la primera fase: cómo te mapean el dominio.

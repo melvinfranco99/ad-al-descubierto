@@ -1,0 +1,19 @@
+TÍTULO YOUTUBE: Kerberos explicado con un PARQUE DE ATRACCIONES 🎢
+
+DESCRIPCIÓN:
+TGT, TGS y KDC explicados de forma sencilla. La base para entender Kerberoasting, Golden Ticket y Pass-the-Ticket.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #Kerberos #TGT #TGS
+
+DURACIÓN: 67.5 s
+
+GUION (locución):
+[  0.0s · hook] Kerberos es el protocolo que protege tu empresa. Y se entiende perfecto con un parque de atracciones.
+[  7.0s · analogy] En la entrada del parque enseñas tu DNI y te ponen una pulsera: es el TGT. Para subir a una atracción, enseñas la pulsera en taquilla y te dan un tique: es el TGS. Y con ese tique subes a la atracción, que es el servicio.
+[ 21.5s · diagram] En la red: Ana se identifica ante el KDC y recibe su TGT. Luego presenta el TGT y pide un ticket para el servidor de ficheros. Recibe el TGS y se lo enseña al servidor, que la deja pasar sin hablar con el controlador.
+[ 35.4s · card] Datos clave: el puerto ochenta y ocho. El TGT dura diez horas por defecto. Los relojes no pueden diferir más de cinco minutos. Y todos los TGT van firmados por la cuenta K R B T G T.
+[ 48.9s · quiz] Mini reto: si robas el hash de la cuenta K R B T G T, ¿qué puedes falsificar?
+[ 57.8s · quiz] La A. Eso es un Golden Ticket, y tendrá su propio episodio.
+[ 63.6s · outro] Sígueme para no perderte los ataques a Kerberos.

@@ -1,0 +1,19 @@
+TÍTULO YOUTUBE: LLMNR Poisoning: te roban el hash por escribir mal un nombre 📢
+
+DESCRIPCIÓN:
+Cómo un atacante en la red local responde a peticiones LLMNR/NBT-NS y captura hashes NetNTLMv2. Y cómo desactivarlo.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #LLMNR #Responder #NTLM
+
+DURACIÓN: 66.9 s
+
+GUION (locución):
+[  0.0s · hook] Escribes mal el nombre de una carpeta compartida y regalas tu hash a un atacante. Así es el envenenamiento LLMNR.
+[  8.3s · analogy] Imagina que gritas en la oficina: ¿quién es el servidor de impresión? Y alguien que no conoces contesta: ¡yo! dame tus credenciales. Y tu PC se las da.
+[ 19.2s · diagram] En la red: Ana busca el recurso fileservr, mal escrito. El DNS no lo encuentra. El PC pregunta a todos por LLMNR. El atacante contesta que es él y el PC le envía su autenticación NTLM, con el hash listo para crackear.
+[ 35.6s · checklist] Cómo cerrarlo: desactiva LLMNR por GPO, desactiva NetBIOS sobre TCP/IP, exige firma SMB para que no puedan reenviar el hash y usa contraseñas largas para que no se pueda crackear.
+[ 47.9s · quiz] Mini reto: ¿cuándo pregunta tu PC por LLMNR?
+[ 55.5s · quiz] La B. Cuando el DNS no resuelve un nombre, el PC pregunta a toda la red.
+[ 62.1s · outro] Sígueme: en el siguiente, ni siquiera hace falta crackear el hash.

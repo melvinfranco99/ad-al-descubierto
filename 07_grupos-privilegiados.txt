@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: Los 5 grupos más PELIGROSOS de Active Directory 👑
+
+DESCRIPCIÓN:
+Domain Admins, Enterprise Admins y otros grupos que dan control total. Algunos te sorprenderán.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #DomainAdmins #PrivilegeEscalation #ActiveDirectory
+
+DURACIÓN: 51.6 s
+
+GUION (locución):
+[  0.0s · hook] Hay grupos en Active Directory que son llaves maestras. Y algunos parecen inofensivos.
+[  6.4s · table] Los clásicos: Domain Admins controla el dominio. Enterprise Admins, el bosque entero. Pero ojo con Backup Operators, que puede copiar el NTDS, con Account Operators, que crea y modifica cuentas, y con DNS Admins, que históricamente permitía ejecutar código en el controlador.
+[ 24.1s · bars] En una auditoría típica, el problema no es el grupo, es cuánta gente hay dentro. Lo recomendable es tener los mínimos, y lo que se encuentra a menudo es esto.
+[ 33.8s · checklist] Reglas de oro: el mínimo de miembros, cuentas de admin separadas de las del día a día, y alertas cuando alguien entra en estos grupos, eventos 4728, 4732 y 4756.
+[ 47.4s · outro] Sígueme para el siguiente: las relaciones de confianza.

@@ -1,0 +1,18 @@
+TÍTULO YOUTUBE: ADCS ESC1: un certificado que te convierte en admin 📜
+
+DESCRIPCIÓN:
+Cómo una plantilla de certificados mal configurada permite pedir un certificado a nombre de un administrador.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #ADCS #ESC1 #Certificados
+
+DURACIÓN: 54.7 s
+
+GUION (locución):
+[  0.0s · hook] Pides un certificado digital, escribes que eres el administrador, y la entidad certificadora te lo firma. Así es E S C uno.
+[  8.6s · analogy] Es como una oficina que expide carnés y te deja escribir a ti el nombre que aparece. Escribes el del director, y el carné es oficial.
+[ 17.2s · card] La plantilla es vulnerable si se juntan cuatro cosas: usuarios normales pueden pedirla, el solicitante elige el nombre, sirve para autenticarse y no requiere aprobación.
+[ 27.1s · diagram] El ataque: el atacante pide un certificado a nombre del administrador. La entidad lo firma. Con ese certificado pide un TGT al controlador y ya es administrador.
+[ 38.1s · checklist] Defensa: audita las plantillas con herramientas como Locksmith o Certipy, quita la opción de que el solicitante elija el nombre, exige aprobación de un gestor y trata la entidad certificadora como nivel cero.
+[ 49.4s · outro] Sígueme: el último ataque del módulo es una contraseña olvidada en SYSVOL.

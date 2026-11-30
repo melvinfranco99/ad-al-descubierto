@@ -1,0 +1,18 @@
+TÍTULO YOUTUBE: Los 6 Event IDs que delatan un ataque a Active Directory 🚨
+
+DESCRIPCIÓN:
+4625, 4768, 4769, 4662, 4728 y 5136: qué significan y qué ataque delatan.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #EventID #SIEM #Detección
+
+DURACIÓN: 64.2 s
+
+GUION (locución):
+[  0.0s · hook] Los atacantes dejan huellas. Estos son los seis eventos de Windows que más ataques a Active Directory delatan.
+[  7.4s · table] Apunta: 4625, inicios de sesión fallidos: spraying. 4768 sin preautenticación: AS-REP roasting. 4769 con RC4: Kerberoasting. 4662 con permisos de replicación: DCSync. 4728, alguien entra en un grupo privilegiado. Y 5136, cambios en objetos como GPOs o permisos.
+[ 35.2s · statement] Pero solo sirven si los recoges. Activa la auditoría avanzada y envía los registros de los controladores a un SIEM.
+[ 42.9s · quiz] Mini reto: muchos eventos 4769 con cifrado RC4 de un mismo usuario. ¿Qué ataque es?
+[ 54.3s · quiz] La A. Kerberoasting: está pidiendo muchos tickets de servicio para crackearlos.
+[ 59.8s · outro] Sígueme: en el siguiente ponemos trampas a los atacantes.

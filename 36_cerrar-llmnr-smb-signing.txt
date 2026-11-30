@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: 3 configuraciones que cortan el robo de hashes en tu red 🚪
+
+DESCRIPCIÓN:
+Desactivar LLMNR y NBT-NS y exigir firma SMB y LDAP: tres cambios que neutralizan Responder y NTLM Relay.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #LLMNR #SMBSigning #Hardening
+
+DURACIÓN: 46.3 s
+
+GUION (locución):
+[  0.0s · hook] Tres configuraciones que cortan de raíz los ataques de red más usados en pentesting interno.
+[  5.7s · steps] Uno: desactiva LLMNR con la GPO desactivar resolución de nombres de multidifusión. Dos: desactiva NetBIOS sobre TCP IP por DHCP o en el adaptador. Tres: exige la firma en SMB y en LDAP, más channel binding.
+[ 21.6s · table] Qué ataque corta cada una: LLMNR y NetBIOS cortan el envenenamiento tipo Responder. La firma SMB corta el relay contra servidores. La firma LDAP y channel binding cortan el relay contra el controlador.
+[ 35.8s · statement] Pruébalo primero en un grupo pequeño de equipos: algún dispositivo antiguo podría dejar de funcionar.
+[ 41.9s · outro] Sígueme: en el siguiente, los eventos que debes vigilar.

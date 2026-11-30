@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: GPO explicadas: el mando a distancia de tu red 🎮
+
+DESCRIPCIÓN:
+Qué son las directivas de grupo, para qué sirven y por qué un atacante con permisos sobre una GPO puede controlar cientos de equipos.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #GPO #GroupPolicy #Windows
+
+DURACIÓN: 46.7 s
+
+GUION (locución):
+[  0.0s · hook] Con un solo cambio puedes configurar diez mil ordenadores a la vez. Para bien o para mal. Son las GPO.
+[  7.9s · steps] Una directiva de grupo funciona así: el administrador crea una regla, por ejemplo bloquear el USB. La vincula a una unidad organizativa. Los equipos la descargan del controlador de dominio cada noventa minutos más o menos. Y se aplica sola.
+[ 23.8s · diagram] Ahora el lado oscuro: si un atacante consigue permiso de edición sobre una GPO, puede meter una tarea programada maliciosa y todos los equipos de esa unidad la ejecutarán.
+[ 33.5s · checklist] Defensa: revisa quién puede editar cada GPO, vigila cambios con el evento 5136 y trata las GPO que afectan a controladores como nivel cero.
+[ 43.5s · outro] Sígueme para el siguiente episodio.

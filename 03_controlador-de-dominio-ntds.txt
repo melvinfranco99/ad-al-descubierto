@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: NTDS.dit: el archivo MÁS valioso de tu empresa 💎
+
+DESCRIPCIÓN:
+Qué es un controlador de dominio, qué guarda NTDS.dit y por qué los atacantes lo quieren por encima de todo.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #NTDS #DomainController #Hashes
+
+DURACIÓN: 47.9 s
+
+GUION (locución):
+[  0.0s · hook] Hay un archivo en tu empresa que contiene las contraseñas de todo el mundo. Se llama N T D S punto dit.
+[  7.1s · card] El controlador de dominio guarda la base de datos de Active Directory: el archivo N T D S punto dit. Dentro están todos los usuarios, grupos y equipos, y los hashes de todas las contraseñas, incluida la de la cuenta K R B T G T, que firma todos los tickets Kerberos.
+[ 22.7s · diagram] Por eso el ataque típico termina aquí: el atacante consigue privilegios de administrador del dominio, copia el NTDS o pide los hashes por replicación y desde ese momento puede ser cualquier usuario.
+[ 33.8s · checklist] Protégelo así: los controladores de dominio solo para administrar el dominio, muy pocas personas con acceso, copias de seguridad cifradas y aisladas y alertas si alguien copia ese archivo.
+[ 44.2s · outro] Sígueme, que esto es solo el principio.

@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: gMSA: cuentas de servicio que se protegen solas 🤖
+
+DESCRIPCIÓN:
+Las Group Managed Service Accounts eliminan las contraseñas débiles de servicios y matan el Kerberoasting.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #gMSA #Kerberoasting #ServiceAccounts
+
+DURACIÓN: 45.3 s
+
+GUION (locución):
+[  0.0s · hook] ¿Y si tus cuentas de servicio tuvieran contraseñas de ciento veinte caracteres que nadie conoce y que cambian solas? Existen: gMSA.
+[  8.8s · table] Comparamos: una cuenta de servicio clásica suele tener una contraseña humana; una gMSA, ciento veinte caracteres aleatorios. La clásica no rota nunca; la gMSA cada treinta días. Y la clásica la conoce alguien; la gMSA, nadie.
+[ 24.9s · crack] ¿Recuerdas el Kerberoasting? Con una gMSA, el ticket se puede robar igual, pero crackearlo es imposible en la práctica.
+[ 33.4s · steps] Para empezar: crea la clave raíz KDS, crea la gMSA, indica qué servidores pueden usarla y configura el servicio para que la use.
+[ 42.3s · outro] Sígueme para más defensas.

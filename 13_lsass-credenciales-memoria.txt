@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: LSASS: el proceso que todos los atacantes quieren volcar 🧠
+
+DESCRIPCIÓN:
+Qué guarda LSASS en memoria, por qué los atacantes lo vuelcan y cómo protegerlo con Credential Guard y RunAsPPL.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #LSASS #Mimikatz #CredentialGuard
+
+DURACIÓN: 49.5 s
+
+GUION (locución):
+[  0.0s · hook] Cuando un administrador inicia sesión en tu PC, deja sus credenciales en la memoria. Y alguien puede ir a buscarlas.
+[  7.9s · analogy] LSASS es como el recepcionista de un hotel: guarda copias de las llaves de quien ha entrado para no pedírselas cada vez. Si alguien asalta la recepción, se lleva las llaves de todos.
+[ 18.4s · diagram] El escenario típico: un admin del dominio se conecta a un PC para arreglar algo. Sus credenciales quedan en LSASS. El atacante, que ya controla ese PC, vuelca la memoria y obtiene la identidad del administrador.
+[ 31.9s · checklist] Cómo protegerlo: activa Credential Guard, que aísla los secretos con virtualización, activa LSA como proceso protegido, usa la regla ASR que bloquea el robo de credenciales de LSASS y nunca inicies sesión con un admin del dominio en un PC normal.
+[ 46.4s · outro] Sígueme para seguir aprendiendo.

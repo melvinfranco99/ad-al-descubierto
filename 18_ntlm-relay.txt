@@ -1,0 +1,17 @@
+TÍTULO YOUTUBE: NTLM Relay: el ataque del intermediario 🔁
+
+DESCRIPCIÓN:
+Cómo un atacante reenvía tu autenticación NTLM a otro servidor sin conocer tu contraseña, y por qué la firma SMB/LDAP lo frena.
+
+⚠️ Contenido educativo. Practica solo en laboratorios propios o con autorización por escrito.
+
+#ActiveDirectory #Ciberseguridad #Hacking #Shorts #Pentesting #BlueTeam #NTLMRelay #SMBSigning #MITM
+
+DURACIÓN: 49.5 s
+
+GUION (locución):
+[  0.0s · hook] ¿Para qué crackear tu contraseña si puedo usar tu autenticación en directo? Esto es NTLM Relay.
+[  7.0s · analogy] Es como un intermediario en una llamada: el banco te hace una pregunta de seguridad a través de él, tú respondes, y él usa tu respuesta para entrar en tu cuenta.
+[ 16.0s · diagram] En la red: la víctima se conecta al atacante, por ejemplo tras un envenenamiento LLMNR. El atacante abre a la vez una sesión contra un servidor. Pasa el reto a la víctima y reenvía su respuesta. Y entra en el servidor como si fuera ella.
+[ 31.7s · table] La clave está en la firma. Con SMB sin firma obligatoria, el relay funciona. Con firma obligatoria, falla. Lo mismo con LDAP: exige firma y channel binding.
+[ 44.4s · outro] Sígueme: en el próximo, un ataque que esquiva los bloqueos de cuenta.
